@@ -1,4 +1,4 @@
-# ServiceNow CMDB Troubleshooting Lab
+# ServiceNow CMDB Troubleshooting 
 
 ## Incident Scenario
 
