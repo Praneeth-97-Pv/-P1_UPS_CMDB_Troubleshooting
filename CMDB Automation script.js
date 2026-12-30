@@ -1,3 +1,4 @@
+//The consolidated JavaScript provides a single executable implementation for performing all CMDB diagnostic assessments. Execute the complete script within the ServiceNow Scripts - Background module while retaining the existing function structure and diagnostic logic. Configure the MODE parameter to select the required diagnostic operation and specify the affected CI identifiers using the CI_IDS parameter to define the investigation scope. The script is self-contained and does not require external script files or additional code dependencies
 // ServiceNow Global Scripts - Background
 // Read-only CMDB diagnostic script.
 //
